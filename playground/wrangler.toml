@@ -9,3 +9,6 @@ directory = "./dist"
 [[routes]]
 pattern = "hron.io"
 custom_domain = true
+
+[observability]
+enabled = true
